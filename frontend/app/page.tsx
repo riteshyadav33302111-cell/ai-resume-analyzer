@@ -41,7 +41,7 @@ export default function Home() {
           { label: "Roast Mode", icon: "🔥" },
           { label: "ATS Check", icon: "🤖" },
           { label: "Recruiter", icon: "🎯" },
-          { label: "Rewrite", icon: "✍️" },
+      
         ].map((item) => (
           <div key={item.label} style={{ background: "rgba(255,255,255,0.03)", border: "1px solid rgba(34,197,94,0.15)", borderRadius: "12px", padding: "16px 12px", textAlign: "center" }}>
             <div style={{ fontSize: "22px", marginBottom: "8px" }}>{item.icon}</div>
