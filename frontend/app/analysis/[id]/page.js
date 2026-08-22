@@ -22,7 +22,7 @@ function AnalysisContent() {
     roast: { label: "Roast Mode", icon: "🔥" },
     recruiter: { label: "Recruiter View", icon: "🎯" },
     ats: { label: "ATS Check", icon: "🤖" },
-    rewrite: { label: "Resume Rewrite", icon: "✍️" },
+
   };
 
   const current = modeConfig[mode] || { label: "Analysis", icon: "📄" };
